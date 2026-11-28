@@ -1,0 +1,7 @@
+users.json
+subscription_requests.json
+admin-secrets.json
+__pycache__/
+*.pyc
+
+chat_usage.json
